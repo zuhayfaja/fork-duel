@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="200" height="120">
+  <rect width="200" height="120" fill="#0A0E1A"/>
+  <!-- Genesis Colossus Head & Shoulders -->
+  <polygon points="100,20 140,45 130,105 70,105 60,45" fill="#241B08" stroke="#FFD166" stroke-width="3"/>
+  <circle cx="100" cy="55" r="16" fill="#15803D" stroke="#4ADE80" stroke-width="2.5"/>
+  <circle cx="100" cy="55" r="6" fill="#FEF08A"/>
+</svg>

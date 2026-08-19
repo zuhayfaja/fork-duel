@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="200" height="120">
+  <rect width="200" height="120" fill="#0A0E1A"/>
+  <!-- Fortress Warden Barricade -->
+  <polygon points="50,30 150,30 160,85 100,105 40,85" fill="#1C180E" stroke="#FFD166" stroke-width="3"/>
+  <line x1="100" y1="30" x2="100" y2="105" stroke="#F59E0B" stroke-width="2"/>
+  <line x1="50" y1="65" x2="150" y2="65" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="100" cy="65" r="10" fill="#FFD166"/>
+</svg>

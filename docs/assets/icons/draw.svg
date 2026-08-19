@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="drawGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A5F3FC"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <!-- Card Draw / Packet Stream -->
+  <rect x="18" y="10" width="34" height="44" rx="4" fill="#0A182E" stroke="url(#drawGrad)" stroke-width="2.5"/>
+  <rect x="12" y="16" width="34" height="44" rx="4" fill="#0E2344" stroke="url(#drawGrad)" stroke-width="2.5"/>
+  <path d="M 29,38 L 29,26 L 35,26 L 35,38 L 41,38 L 32,48 L 23,38 Z" fill="url(#drawGrad)"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="200" height="120">
+  <rect width="200" height="120" fill="#0A0E1A"/>
+  <!-- Binary Matrix Streams -->
+  <g fill="#00E5FF" fill-opacity="0.3" font-family="monospace" font-size="10">
+    <text x="20" y="30">0 1 0 1</text>
+    <text x="20" y="60">1 1 0 0</text>
+    <text x="20" y="90">0 0 1 1</text>
+    <text x="140" y="30">1 0 1 0</text>
+    <text x="140" y="60">0 1 1 0</text>
+    <text x="140" y="90">1 1 0 1</text>
+  </g>
+  <!-- Kinetic Bit Shifter Core -->
+  <circle cx="100" cy="60" r="32" fill="#0A182E" stroke="#00E5FF" stroke-width="3"/>
+  <circle cx="100" cy="60" r="20" fill="#0284C7" fill-opacity="0.5" stroke="#38BDF8" stroke-width="2" stroke-dasharray="6 3"/>
+  <polygon points="100,45 110,65 90,65" fill="#E0F2FE"/>
+  <polygon points="100,75 90,55 110,55" fill="#00E5FF"/>
+</svg>

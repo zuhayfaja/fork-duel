@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="manaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A5F3FC"/>
+      <stop offset="50%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="manaFacet" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Hex Gem -->
+  <polygon points="32,6 54,18 54,46 32,58 10,46 10,18" fill="#0A182E" stroke="url(#manaGrad)" stroke-width="3"/>
+  <!-- Inner Crystal Facets -->
+  <polygon points="32,12 48,22 48,42 32,52 16,42 16,22" fill="url(#manaGrad)" fill-opacity="0.35"/>
+  <polygon points="32,12 48,22 32,32 16,22" fill="url(#manaFacet)"/>
+  <line x1="32" y1="32" x2="32" y2="52" stroke="#A5F3FC" stroke-width="2"/>
+  <line x1="32" y1="32" x2="48" y2="42" stroke="#A5F3FC" stroke-width="1.5"/>
+  <line x1="32" y1="32" x2="16" y2="42" stroke="#A5F3FC" stroke-width="1.5"/>
+</svg>

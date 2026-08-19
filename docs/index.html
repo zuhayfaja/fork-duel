@@ -3,160 +3,343 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fork Duel — provably fair 1v1 card duel, no server, no accounts</title>
-<meta name="description" content="Fork Duel is a 1v1 turn-based card duel on the Holepunch stack. The deck shuffle is provably fair, matches are peer-to-peer, and every match is a signed, auditable log.">
+<meta name="color-scheme" content="dark">
+<title>Fork Duel — provably fair 1v1 card duels. No server. No accounts.</title>
+<meta name="description" content="Fork Duel is a 1v1 turn-based card duel where the shuffle itself is provably fair. Matches run peer-to-peer over the Hyperswarm DHT with no server and no account system, and every match is a signed, auditable log.">
+<meta property="og:title" content="Fork Duel — provably fair 1v1 card duels">
+<meta property="og:description" content="The shuffle is provably fair. The match is signed. No server, no accounts.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zuhayfaja.github.io/fork-duel/">
+<meta property="og:image" content="https://zuhayfaja.github.io/fork-duel/assets/onboarding/onboarding_1_battle.jpg">
+<link rel="icon" type="image/svg+xml" href="assets/app_icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
-<link rel="icon" href="assets/logo.png">
 </head>
 <body>
 
-<header class="nav">
-  <div class="nav-inner">
-    <span class="brand">Fork Duel</span>
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="#top">
+      <img src="assets/app_icon.svg" alt="" width="30" height="30">
+      <span>Fork Duel</span>
+    </a>
     <nav>
+      <a href="#proof">Proof</a>
+      <a href="#codex">Codex</a>
+      <a href="#gallery">Gallery</a>
       <a href="#download">Download</a>
-      <a href="#how">How it works</a>
-      <a href="#screens">Screens</a>
-      <a href="#limitations">Limitations</a>
       <a href="#faq">FAQ</a>
-      <a href="https://github.com/zuhayfaja/fork-duel">GitHub</a>
+      <a class="nav-gh" href="https://github.com/zuhayfaja/fork-duel" target="_blank" rel="noopener">GitHub ↗</a>
     </nav>
   </div>
 </header>
 
-<main>
+<main id="top">
 
+<!-- ══════════ HERO ══════════ -->
 <section class="hero">
-  <img class="hero-logo" src="assets/logo.png" alt="Fork Duel">
-  <h1>A card duel where <em>the shuffle itself</em> is provably fair.</h1>
-  <p class="lede">1v1 turn-based combat over a peer-to-peer connection. No server.
-  No account. Every match is a signed, auditable log — anyone can verify that
-  neither player could rig the deck, the rolls, or the result.</p>
-  <div class="cta">
-    <a class="btn btn-primary" id="download-btn" href="https://github.com/zuhayfaja/fork-duel/releases/latest">
-      Download for Android
-    </a>
-    <span class="meta" id="version-label">v0.0.1 · 217 MB · Android 12+</span>
-  </div>
-  <div class="meta">Two devices needed to play. Checksums: <a id="sha-link" href="https://github.com/zuhayfaja/fork-duel/releases/latest/download/SHA256SUMS">SHA256SUMS</a></div>
-</section>
-
-<section id="download" class="section">
-  <h2>Download &amp; install</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>Android APK</h3>
-      <p>One package for both arm64 and x86_64 devices. Android 12 (API 31) or newer.</p>
-      <a class="btn btn-primary" href="https://github.com/zuhayfaja/fork-duel/releases/latest">Get the latest release</a>
-      <p class="meta">Self-signed · CN=Fork Duel, O=Fowzana Soft Solution · sideload with
-      "install unknown apps" enabled.</p>
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <img class="hero-logo" src="assets/logo.svg" alt="Fork Duel — provably fair · P2P cryptographic battle">
+      <h1>The shuffle is <span class="grad-cyan">provably fair</span>.<br>The match is <span class="grad-magenta">signed</span>.<br>The log never lies.</h1>
+      <p class="lede">Fork Duel is a 1v1 turn-based card battle that runs peer-to-peer —
+        no server, no accounts. Both players hold a cryptographic proof that neither could
+        rig the deck, the rolls, or the result, and any third party can verify a finished
+        match from its signed log alone.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" id="download-btn" href="https://github.com/zuhayfaja/fork-duel/releases/latest">
+          <span>Download APK</span>
+          <small id="version-chip">v0.0.1</small>
+        </a>
+        <a class="btn btn-ghost" href="#proof">How the proof works</a>
+      </div>
+      <ul class="hero-meta">
+        <li>Android 12+</li>
+        <li id="size-chip">217 MB</li>
+        <li>arm64 · x86_64</li>
+        <li>Two devices to play</li>
+      </ul>
     </div>
-    <div class="card">
-      <h3>iOS</h3>
-      <p>Not yet. The Swift plugin needs a macOS build host — on the roadmap.</p>
+
+    <div class="terminal" role="img" aria-label="A session transcript showing a provably fair match setup">
+      <div class="terminal-bar">
+        <span class="dot red"></span><span class="dot amber"></span><span class="dot green"></span>
+        <span class="terminal-title">fork-duel — match session</span>
+      </div>
+      <div class="terminal-body">
+<pre><span class="t-prompt">$</span> fork-duel --create-match
+<span class="t-dim">[00:00.001]</span> identity    <span class="t-dim">ed25519 keypair derived</span>       <span class="t-ok">✓</span>
+<span class="t-dim">[00:00.004]</span> commitment  <span class="t-dim">H(domain ‖ pk ‖ seed)</span>          <span class="t-ok">✓</span>
+<span class="t-dim">[00:00.032]</span> DHT         <span class="t-dim">peer connected via hyperswarm</span> <span class="t-ok">✓</span>
+<span class="t-dim">[00:00.047]</span> opponent    <span class="t-dim">commitment verified</span>          <span class="t-ok">✓</span>
+<span class="t-dim">[00:00.051]</span> reveal      <span class="t-dim">seed published, checked</span>     <span class="t-ok">✓</span>
+<span class="t-dim">[00:00.052]</span> finalSeed   <span class="t-dim">both keys, pubkey order</span>     <span class="t-ok">✓</span>
+<span class="t-dim">[00:00.053]</span> shuffle     <span class="t-dim">Fisher-Yates, rejection sampled</span> <span class="t-ok">✓</span>
+<span class="t-dim">[00:00.054]</span> log         <span class="t-dim">signed · length 7 · no forks</span>  <span class="t-ok">✓</span>
+<span class="t-caret">█</span></pre>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="how" class="section alt">
-  <h2>How the fairness proof works</h2>
-  <ol class="steps">
-    <li><strong>Commit.</strong> Each player picks a secret 32-byte seed and publishes
-    <code>commitment = H(domain ‖ pubkey ‖ seed)</code> to the match log.</li>
-    <li><strong>Lock.</strong> Seeds are only revealed after <em>both</em> commitments are
-    on the log. Revealing early is a forfeit, so refusing to reveal is never profitable.</li>
-    <li><strong>Combine.</strong> <code>finalSeed = H(domain ‖ (pubkey, seed) pairs in pubkey order)</code> —
-    order depends on neither network timing nor grindable seed values.</li>
-    <li><strong>Shuffle.</strong> The deck is Fisher-Yates shuffled from a deterministic byte
-    stream derived from <code>finalSeed</code>, with rejection sampling — no modulo bias.</li>
-  </ol>
-  <p class="note">Anyone holding the match log can recompute every step and confirm the deck
-  order. Rigging it requires breaking SHA-256 or Ed25519.</p>
+<!-- ══════════ TRUST STRIP ══════════ -->
+<section class="trust">
+  <div class="container trust-grid">
+    <div class="trust-item"><strong>221</strong><span>automated tests</span></div>
+    <div class="trust-item"><strong>2</strong><span>devices, one live match</span></div>
+    <div class="trust-item"><strong>0</strong><span>servers · 0 accounts</span></div>
+    <div class="trust-item"><strong>100%</strong><span>of rolls auditable</span></div>
+  </div>
 </section>
 
+<!-- ══════════ PROOF ══════════ -->
+<section id="proof" class="section">
+  <div class="container">
+    <p class="kicker">The core promise</p>
+    <h2 class="reveal">Fairness you can verify,<br>not just trust</h2>
+    <p class="section-lede reveal">Both players commit a secret seed before the deck exists.
+      The deck is derived from both secrets — so neither player can choose their seed knowing
+      the other's. Every step is public and signed.</p>
+
+    <div class="proof-steps">
+      <article class="step reveal">
+        <span class="step-num">01</span>
+        <h3>Commit</h3>
+        <p>Each player publishes <code>H(domain ‖ pubkey ‖ seed)</code> to the match log —
+          a binding commitment to a secret 32-byte seed.</p>
+      </article>
+      <div class="step-arrow" aria-hidden="true">→</div>
+      <article class="step reveal">
+        <span class="step-num">02</span>
+        <h3>Lock</h3>
+        <p>Seeds stay sealed until <em>both</em> commitments are on the log. Revealing early
+          is a forfeit — refusing to reveal is never profitable.</p>
+      </article>
+      <div class="step-arrow" aria-hidden="true">→</div>
+      <article class="step reveal">
+        <span class="step-num">03</span>
+        <h3>Combine</h3>
+        <p><code>finalSeed = H(domain ‖ pubkey-ordered seeds)</code> — the result depends on
+          neither network timing nor grindable values.</p>
+      </article>
+      <div class="step-arrow" aria-hidden="true">→</div>
+      <article class="step reveal">
+        <span class="step-num">04</span>
+        <h3>Shuffle</h3>
+        <p>Fisher-Yates from a deterministic byte stream of <code>finalSeed</code>, with
+          rejection sampling — no modulo bias.</p>
+      </article>
+    </div>
+
+    <p class="note reveal">Anyone holding the match log can recompute every step and confirm
+      the deck order. Rigging it requires breaking SHA-256 or Ed25519 — and either side can
+      replay the whole match in the in-app Chrono-tree, a fork included.</p>
+  </div>
+</section>
+
+<!-- ══════════ FEATURES ══════════ -->
+<section class="section alt">
+  <div class="container">
+    <p class="kicker">What you get</p>
+    <h2 class="reveal">Built for honesty,<br>engineered for play</h2>
+
+    <div class="features">
+      <article class="feature reveal">
+        <img src="assets/icons/dht.svg" alt="" width="40" height="40">
+        <h3>Peer-to-peer, no server</h3>
+        <p>Matches run over the Hyperswarm DHT. Join by scanning a QR code or pasting a
+          match key — there is no account to create and nothing to sign up for.</p>
+      </article>
+      <article class="feature reveal">
+        <img src="assets/icons/fork.svg" alt="" width="40" height="40">
+        <h3>Signed match log</h3>
+        <p>The whole match is an append-only hypercore log. Every entry is signed over
+          <code>(matchId, seq, type, payload)</code>, so nothing can be renumbered,
+          re-ordered, or lifted into another match.</p>
+      </article>
+      <article class="feature reveal">
+        <img src="assets/icons/verified.svg" alt="" width="40" height="40">
+        <h3>Audit any match</h3>
+        <p>Replay and verify a finished match from its log alone. A tampered or forked log
+          is detected, not hidden — and renders as <em>disputed</em>, never a clean win.</p>
+      </article>
+      <article class="feature reveal">
+        <img src="assets/icons/attack.svg" alt="" width="40" height="40">
+        <h3>No hidden rolls</h3>
+        <p>Damage, draws, and the final deck order all derive from committed, published
+          data. What you see on the board is what the log says — exactly.</p>
+      </article>
+      <article class="feature reveal">
+        <img src="assets/icons/stealth.svg" alt="" width="40" height="40">
+        <h3>Private career ledger</h3>
+        <p>Your stats live in a private store that never replicates. Share signed rival
+          cards after a match — boasts you can prove are yours.</p>
+      </article>
+      <article class="feature reveal">
+        <img src="assets/icons/ble.svg" alt="" width="40" height="40">
+        <h3>Off-grid transport</h3>
+        <p>Bluetooth LE is engineered and tested in the worklet; it ships compiled out in
+          v0.0.1 and is the fastest route to playing with no network at all.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CODEX ══════════ -->
+<section id="codex" class="section">
+  <div class="container">
+    <p class="kicker">The Codex</p>
+    <h2 class="reveal">24 cards. No packs. No grind.</h2>
+    <p class="section-lede reveal">Every card ships with the app — the only grind is
+      reading what they do. Hover the codex.</p>
+    <div class="codex-grid" id="codex-grid"><!-- cards injected --></div>
+  </div>
+</section>
+
+<!-- ══════════ FIGHTERS ══════════ -->
+<section class="section alt">
+  <div class="container">
+    <p class="kicker">Choose your fighter</p>
+    <h2 class="reveal">Twelve operators,<br>one arena</h2>
+    <div class="fighters" id="fighters"><!-- avatars injected --></div>
+  </div>
+</section>
+
+<!-- ══════════ GALLERY ══════════ -->
+<section id="gallery" class="section">
+  <div class="container">
+    <p class="kicker">From the app</p>
+    <h2 class="reveal">Drawn in the arena</h2>
+    <div class="gallery">
+      <figure class="gallery-tall reveal">
+        <img src="assets/onboarding/onboarding_1_battle.jpg" alt="A duel in the arena" loading="lazy">
+        <figcaption>The arena</figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="assets/onboarding/onboarding_2_shuffle.jpg" alt="The provably fair shuffle" loading="lazy">
+        <figcaption>The shuffle, made visible</figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="assets/onboarding/onboarding_3_codex.jpg" alt="The card codex" loading="lazy">
+        <figcaption>The codex</figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="assets/onboarding/onboarding_4_network.jpg" alt="Peer-to-peer networking" loading="lazy">
+        <figcaption>Peer-to-peer, everywhere</figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="assets/onboarding/onboarding_5_coffee.jpg" alt="A fair duel anywhere" loading="lazy">
+        <figcaption>A fair duel, anywhere</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ DOWNLOAD ══════════ -->
+<section id="download" class="section alt download">
+  <div class="container download-grid">
+    <div class="download-copy reveal">
+      <p class="kicker">Get the app</p>
+      <h2>Play a duel<br>tonight</h2>
+      <p>One APK for both CPU architectures. Sideload in three steps, then grab a friend
+        and a QR code.</p>
+      <a class="btn btn-primary btn-lg" id="download-btn-2" href="https://github.com/zuhayfaja/fork-duel/releases/latest">
+        <span>Download APK</span>
+        <small id="version-chip-2">v0.0.1</small>
+      </a>
+      <div class="download-links">
+        <a id="sha-link" href="https://github.com/zuhayfaja/fork-duel/releases/latest/download/SHA256SUMS">SHA256SUMS</a>
+        <a href="https://github.com/zuhayfaja/fork-duel/releases" target="_blank" rel="noopener">All releases ↗</a>
+      </div>
+    </div>
+    <ol class="install-steps reveal">
+      <li><span>1</span><div><strong>Download the APK</strong><p>arm64 + x86_64 in one file, signed with a 30-year certificate.</p></div></li>
+      <li><span>2</span><div><strong>Allow unknown sources</strong><p>Android will ask on first install — this app is sideloaded by design.</p></div></li>
+      <li><span>3</span><div><strong>Create a match, share the QR</strong><p>Host on one device, scan on the other, and play over the DHT.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ══════════ LIMITATIONS ══════════ -->
 <section class="section">
-  <h2>What you get</h2>
-  <div class="grid features">
-    <div class="card"><h3>Peer-to-peer, no server</h3><p>Matches run over the
-    Hyperswarm DHT — the app never touches a server, and there is no account to
-    create. Match keys are shared as a QR code or text.</p></div>
-    <div class="card"><h3>Signed match log</h3><p>Commitments, seeds, moves and
-    damage rolls are appended to a signed log owned by the host. Guest entries are
-    signed by the guest and relayed verbatim — the host controls order, never content.</p></div>
-    <div class="card"><h3>Audit any match</h3><p>Replay and verify a finished match
-    from its log alone. A forked or tampered match is detected, not hidden — and
-    it renders as disputed rather than a clean win.</p></div>
-    <div class="card"><h3>Off-grid option</h3><p>Bluetooth LE transport is
-    engineered but compiled out in v0.0.1 — planned for a future release.</p></div>
-    <div class="card"><h3>Private career ledger</h3><p>Your stats live in a
-    private, never-replicating store on your device. Share signed rival cards
-    after a match — boasts, verifiably yours.</p></div>
-    <div class="card"><h3>Every roll auditable</h3><p>No hidden randomness: damage,
-    draws and the final deck order all derive from published, committed data.</p></div>
+  <div class="container">
+    <p class="kicker">Honest limits of v0.0.1</p>
+    <h2 class="reveal">What this build won't fake</h2>
+    <div class="limits">
+      <article class="reveal"><h3>Open-handed play</h3><p>The deck order is public and draws
+        are deterministic, so either peer can compute the other's hand. v0.0.1 plays
+        open-handed on purpose — concealment would be an overclaim.</p></article>
+      <article class="reveal"><h3>No enforced turn clocks</h3><p>There is no trusted clock on
+        the wire. Host-asserted timeouts render as <em>disputed</em>, never a clean win.
+        Resignations are signed by the loser — fully verifiable.</p></article>
+      <article class="reveal"><h3>BLE compiled out</h3><p>The transport exists in the
+        worklet but ships disabled in v0.0.1 — matches currently need a network.</p></article>
+    </div>
   </div>
 </section>
 
-<section id="screens" class="section alt">
-  <h2>Screens</h2>
-  <div class="gallery">
-    <figure><img src="assets/ui-board.jpg" alt="Game board"><figcaption>The board — open-handed by design</figcaption></figure>
-    <figure><img src="assets/ui-cards.jpg" alt="Card showcase"><figcaption>Card pool</figcaption></figure>
-    <figure><img src="assets/ui-lobby.jpg" alt="Lobby radar"><figcaption>Lobby &amp; radar</figcaption></figure>
-    <figure><img src="assets/ui-audit.jpg" alt="Audit view"><figcaption>Fork audit</figcaption></figure>
-  </div>
-</section>
-
-<section id="limitations" class="section">
-  <h2>Honest limitations of v0.0.1</h2>
-  <ul class="plain">
-    <li><strong>Open-handed play.</strong> Deck order is public and draws are
-    deterministic, so either peer can compute the other's hand. Face-down
-    rendering conceals it from honest players only.</li>
-    <li><strong>No enforced turn clocks.</strong> Without a trusted clock, a
-    timeout forfeit is host-asserted and renders as <em>disputed</em>, never a
-    clean win. Resignations are different — signed by the loser, fully verifiable.</li>
-    <li><strong>BLE transport is compiled out</strong> for now — matches need a
-    network connection (DHT).</li>
-    <li><strong>No practice mode</strong> yet.</li>
-  </ul>
-</section>
-
+<!-- ══════════ FAQ ══════════ -->
 <section id="faq" class="section alt">
-  <h2>FAQ</h2>
-  <div class="faq">
-    <details>
-      <summary>Can a player stack the deck?</summary>
-      <p>No. The shuffle key combines both players' committed secrets, and the
-      order is public after the reveal — either player can verify it, and so can
-      a third party auditing the log.</p>
-    </details>
-    <details>
-      <summary>What stops someone from just quitting after seeing the deck?</summary>
-      <p>Nothing physical — but a missing reveal or move past the deadline is a
-      forfeit, and host-asserted timeouts render as disputed, not wins. Quitting
-      is detectable in the log either way.</p>
-    </details>
-    <details>
-      <summary>Does the app phone home?</summary>
-      <p>No. There is no server to phone. The only network activity is the
-      peer-to-peer DHT swarm and the direct connection to your opponent.</p>
-    </details>
-    <details>
-      <summary>Why is the APK 217 MB?</summary>
-      <p>It bundles the Bare runtime native libraries for two CPU architectures
-      (each libbare-kit.so is 60+ MB) plus the worklet. A single fat APK keeps
-      sideloading simple.</p>
-    </details>
+  <div class="container">
+    <p class="kicker">FAQ</p>
+    <h2 class="reveal">Questions, answered straight</h2>
+    <div class="faq">
+      <details class="reveal">
+        <summary>Can a player stack the deck?</summary>
+        <p>No. The shuffle key combines both players' committed secrets, and the final order
+          is public after the reveal — either player can verify it, and so can a third party
+          auditing the log. Rigging it means breaking SHA-256 or Ed25519.</p>
+      </details>
+      <details class="reveal">
+        <summary>What stops someone from quitting after seeing the deck?</summary>
+        <p>Nothing physical — but a missing reveal or move past the deadline is a forfeit,
+          and host-asserted timeouts render as <em>disputed</em>, not wins. Quitting is
+          detectable in the log either way.</p>
+      </details>
+      <details class="reveal">
+        <summary>Does the app phone home?</summary>
+        <p>No. There is no server to phone. The only network traffic is the peer-to-peer
+          DHT swarm and the direct, Noise-authenticated connection to your opponent. Your
+          career ledger never leaves your device.</p>
+      </details>
+      <details class="reveal">
+        <summary>How do I verify the download?</summary>
+        <p>Compare the file against the published checksum:
+          <code>sha256sum -c SHA256SUMS</code> (or
+          <code>Get-FileHash fork-duel-*.apk -Algorithm SHA256</code> on Windows).</p>
+      </details>
+      <details class="reveal">
+        <summary>Why is the APK 217 MB?</summary>
+        <p>It bundles the Bare runtime native libraries for two CPU architectures — each
+          libbare-kit.so is over 60 MB — plus the entire worklet. A single fat APK keeps
+          sideloading simple; per-ABI builds can follow.</p>
+      </details>
+    </div>
   </div>
 </section>
 
 </main>
 
 <footer class="footer">
-  <p>Fork Duel · a Fowzana Soft Solution project</p>
-  <p class="meta"><a href="https://github.com/zuhayfaja/fork-duel">GitHub repository</a> ·
-  <a href="https://github.com/zuhayfaja/fork-duel/blob/main/LICENSE">MIT License</a> ·
-  APK bundles GPL-3.0 components — full source available on request</p>
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="assets/app_icon.svg" alt="" width="28" height="28">
+      <div>
+        <strong>Fork Duel</strong>
+        <span>a Fowzana Soft Solution project</span>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/zuhayfaja/fork-duel" target="_blank" rel="noopener">Repository</a>
+      <a href="https://github.com/zuhayfaja/fork-duel/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>
+      <a href="https://zuhayfaja.github.io/fork-duel/assets/onboarding/onboarding_1_battle.jpg">Art</a>
+    </div>
+    <p class="footer-note">The APK bundles GPL-3.0 components (Holepunch / Hypercore stack) —
+      full source available on request.</p>
+  </div>
 </footer>
 
 <script src="assets/app.js"></script>

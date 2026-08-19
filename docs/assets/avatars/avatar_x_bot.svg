@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#042116"/>
+      <stop offset="100%" stop-color="#010A07"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="url(#bg)" stroke="#10B981" stroke-width="2.5"/>
+  <!-- Tactical Hex Drone Chassis -->
+  <polygon points="60,22 92,40 92,78 60,96 28,78 28,40" fill="#0C3B2B" stroke="#06B6D4" stroke-width="2"/>
+  <!-- Giant Center Pulse Optic -->
+  <circle cx="60" cy="58" r="18" fill="#031A12" stroke="#10B981" stroke-width="2.5"/>
+  <circle cx="60" cy="58" r="10" fill="#06B6D4"/>
+  <circle cx="60" cy="58" r="4" fill="#FFFFFF"/>
+  <!-- Antenna Sensor Pins -->
+  <circle cx="42" cy="38" r="3" fill="#10B981"/>
+  <circle cx="78" cy="38" r="3" fill="#10B981"/>
+</svg>

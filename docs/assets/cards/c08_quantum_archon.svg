@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="200" height="120">
+  <rect width="200" height="120" fill="#0A0E1A"/>
+  <!-- Colossal Quantum Archon Armor -->
+  <polygon points="100,15 130,45 120,95 80,95 70,45" fill="#0C2340" stroke="#00E5FF" stroke-width="3"/>
+  <!-- Dual Cybernetic Tridents -->
+  <line x1="50" y1="20" x2="50" y2="105" stroke="#38BDF8" stroke-width="3"/>
+  <polygon points="40,20 50,10 60,20" fill="#00E5FF"/>
+  <line x1="150" y1="20" x2="150" y2="105" stroke="#38BDF8" stroke-width="3"/>
+  <polygon points="140,20 150,10 160,20" fill="#00E5FF"/>
+  <!-- Glowing Astral Core -->
+  <circle cx="100" cy="55" r="14" fill="#38BDF8" fill-opacity="0.8"/>
+  <circle cx="100" cy="55" r="6" fill="#FFFFFF"/>
+</svg>

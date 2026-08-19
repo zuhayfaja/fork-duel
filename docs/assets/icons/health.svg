@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="hpGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#86EFAC"/>
+      <stop offset="50%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#15803D"/>
+    </linearGradient>
+    <radialGradient id="hpGlow" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#15803D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Cyber Vitality Heart & Shield -->
+  <path d="M 32,8 L 48,16 C 52,32 44,48 32,58 C 20,48 12,32 16,16 Z" fill="#0E1726" stroke="url(#hpGrad)" stroke-width="3"/>
+  <path d="M 32,14 C 36,10 44,10 48,16 C 52,22 48,32 32,46 C 16,32 12,22 16,16 C 20,10 28,10 32,14 Z" fill="url(#hpGrad)"/>
+  <!-- Glowing Vitality Core -->
+  <circle cx="32" cy="24" r="6" fill="#DCFCE7" opacity="0.8"/>
+</svg>

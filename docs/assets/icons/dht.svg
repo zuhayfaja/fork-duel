@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="dhtGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A5F3FC"/>
+      <stop offset="50%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <!-- Hyperswarm DHT Swarm Mesh -->
+  <circle cx="32" cy="14" r="6" fill="#00E5FF"/>
+  <circle cx="14" cy="46" r="6" fill="#00E5FF"/>
+  <circle cx="50" cy="46" r="6" fill="#00E5FF"/>
+  <circle cx="32" cy="36" r="4" fill="#A5F3FC"/>
+  <path d="M 32,14 L 14,46 L 50,46 Z M 32,14 L 32,36 M 14,46 L 32,36 M 50,46 L 32,36" stroke="url(#dhtGrad)" stroke-width="2" stroke-dasharray="3 3"/>
+</svg>

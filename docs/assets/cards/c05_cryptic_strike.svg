@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="200" height="120">
+  <rect width="200" height="120" fill="#0A0E1A"/>
+  <!-- Piercing Cyber Laser Blade -->
+  <path d="M 20,100 L 170,20 L 180,30 L 30,110 Z" fill="#0284C7" stroke="#00E5FF" stroke-width="2"/>
+  <!-- Energy Spark Burst -->
+  <line x1="160" y1="15" x2="190" y2="35" stroke="#E0F2FE" stroke-width="3"/>
+  <circle cx="170" cy="25" r="8" fill="#00E5FF" fill-opacity="0.8"/>
+  <circle cx="170" cy="25" r="3" fill="#FFFFFF"/>
+</svg>

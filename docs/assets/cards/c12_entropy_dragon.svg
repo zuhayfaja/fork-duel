@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="200" height="120">
+  <rect width="200" height="120" fill="#0A0E1A"/>
+  <!-- Radiant Neon Dragon Silhouette & Wingspan -->
+  <path d="M 100,20 C 70,30 30,10 20,40 C 40,55 70,55 90,45 L 90,95 L 100,105 L 110,95 L 110,45 C 130,55 160,55 180,40 C 170,10 130,30 100,20 Z" fill="#2E0827" stroke="#F72585" stroke-width="3"/>
+  <!-- Glowing Dragon Horns & Eyes -->
+  <polygon points="90,20 100,8 110,20" fill="#FF7DF8"/>
+  <circle cx="94" cy="28" r="2.5" fill="#FEF08A"/>
+  <circle cx="106" cy="28" r="2.5" fill="#FEF08A"/>
+  <!-- Plasma Flame Breath -->
+  <circle cx="100" cy="70" r="12" fill="#F72585" fill-opacity="0.8"/>
+  <circle cx="100" cy="70" r="6" fill="#FEF08A"/>
+</svg>

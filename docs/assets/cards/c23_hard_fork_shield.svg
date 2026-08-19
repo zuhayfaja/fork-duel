@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="200" height="120">
+  <rect width="200" height="120" fill="#0A0E1A"/>
+  <!-- Splitting Hard Fork Citadel Barrier -->
+  <path d="M 60,20 L 95,20 L 95,100 L 60,85 Z" fill="#241B08" stroke="#FFD166" stroke-width="2.5"/>
+  <path d="M 140,20 L 105,20 L 105,100 L 140,85 Z" fill="#241B08" stroke="#FFD166" stroke-width="2.5"/>
+  <!-- Golden Energy Gap -->
+  <line x1="100" y1="10" x2="100" y2="110" stroke="#00E5FF" stroke-width="3" stroke-dasharray="4 3"/>
+  <circle cx="100" cy="60" r="12" fill="#00E5FF" fill-opacity="0.8"/>
+</svg>

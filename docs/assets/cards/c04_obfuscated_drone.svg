@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="200" height="120">
+  <rect width="200" height="120" fill="#0A0E1A"/>
+  <!-- Stealth Drone Airframe -->
+  <polygon points="100,20 160,80 140,85 100,65 60,85 40,80" fill="#0A182E" stroke="#00E5FF" stroke-width="2.5"/>
+  <!-- Cloaking Ring Fields -->
+  <circle cx="100" cy="55" r="30" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="8 4"/>
+  <!-- Crimson Targeting Sensor -->
+  <circle cx="100" cy="48" r="6" fill="#F43F5E"/>
+  <circle cx="100" cy="48" r="2" fill="#FFFFFF"/>
+</svg>

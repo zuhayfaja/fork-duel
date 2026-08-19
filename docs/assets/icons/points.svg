@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="ptsGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="50%" stop-color="#EAB308"/>
+      <stop offset="100%" stop-color="#CA8A04"/>
+    </linearGradient>
+  </defs>
+  <!-- Ranked Star / Score Trophy Diamond -->
+  <polygon points="32,6 38,24 56,24 42,36 48,54 32,42 16,54 22,36 8,24 26,24" fill="#241B08" stroke="url(#ptsGrad)" stroke-width="3"/>
+  <polygon points="32,16 36,28 48,28 38,36 42,48 32,40 22,48 26,36 16,28 28,28" fill="url(#ptsGrad)"/>
+  <circle cx="32" cy="32" r="3" fill="#FFFBEB"/>
+</svg>

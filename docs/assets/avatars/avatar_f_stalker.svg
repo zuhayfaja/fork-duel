@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A0606"/>
+      <stop offset="100%" stop-color="#060101"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="url(#bg)" stroke="#EF4444" stroke-width="2.5"/>
+  <!-- Shadow Cowl / Assassin Mask -->
+  <path d="M30 32 C30 20 90 20 90 32 L96 90 L60 100 L24 90 Z" fill="#1C0909" stroke="#6366F1" stroke-width="1.5"/>
+  <!-- Dual Glowing Ruby Lenses -->
+  <polygon points="38,50 54,48 52,56 40,56" fill="#EF4444"/>
+  <polygon points="82,50 66,48 68,56 80,56" fill="#EF4444"/>
+  <!-- Stealth Respirator Plates -->
+  <polygon points="46,68 74,68 68,88 52,88" fill="#3B0D0D" stroke="#EF4444" stroke-width="1.2"/>
+  <circle cx="54" cy="78" r="2" fill="#6366F1"/>
+  <circle cx="66" cy="78" r="2" fill="#6366F1"/>
+</svg>

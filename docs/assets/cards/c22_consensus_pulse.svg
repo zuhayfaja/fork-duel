@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="200" height="120">
+  <rect width="200" height="120" fill="#0A0E1A"/>
+  <!-- Expanding Consensus Pulse Wave -->
+  <circle cx="100" cy="60" r="15" fill="#FFD166"/>
+  <circle cx="100" cy="60" r="30" fill="none" stroke="#FFD166" stroke-width="3" stroke-opacity="0.8"/>
+  <circle cx="100" cy="60" r="48" fill="none" stroke="#FFD166" stroke-width="2" stroke-dasharray="6 4" stroke-opacity="0.5"/>
+  <circle cx="100" cy="60" r="65" fill="none" stroke="#FFD166" stroke-width="1.5" stroke-opacity="0.3"/>
+</svg>

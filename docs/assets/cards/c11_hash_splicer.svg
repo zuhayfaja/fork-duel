@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="200" height="120">
+  <rect width="200" height="120" fill="#0A0E1A"/>
+  <!-- Dual SHA-256 Splicing Blades -->
+  <path d="M 30,20 L 100,60 L 30,100" fill="none" stroke="#F72585" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 170,20 L 100,60 L 170,100" fill="none" stroke="#A855F7" stroke-width="4" stroke-linecap="round"/>
+  <!-- Spliced Hash Block -->
+  <rect x="85" y="45" width="30" height="30" rx="4" fill="#3B0764" stroke="#F472B6" stroke-width="2"/>
+  <text x="100" y="64" font-family="monospace" font-size="10" fill="#FEF08A" text-anchor="middle">#256</text>
+</svg>

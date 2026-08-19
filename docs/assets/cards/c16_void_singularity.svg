@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="200" height="120">
+  <rect width="200" height="120" fill="#0A0E1A"/>
+  <!-- Event Horizon Black Hole -->
+  <circle cx="100" cy="60" r="36" fill="#000000" stroke="#F72585" stroke-width="4"/>
+  <ellipse cx="100" cy="60" rx="75" ry="18" fill="none" stroke="#FF7DF8" stroke-width="3" stroke-dasharray="8 4" transform="rotate(-15 100 60)"/>
+  <circle cx="100" cy="60" r="14" fill="#000000"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1F000E"/>
+      <stop offset="100%" stop-color="#080004"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="url(#bg)" stroke="#FF0055" stroke-width="2.5"/>
+  <!-- Chromatic Shifted Digital Skull -->
+  <path d="M38 32 C38 18 82 18 82 32 L86 66 L72 88 L48 88 L34 66 Z" fill="#240817" stroke="#00FFFF" stroke-width="1.5" transform="translate(-2, 0)"/>
+  <path d="M38 32 C38 18 82 18 82 32 L86 66 L72 88 L48 88 L34 66 Z" fill="#3D0B25" stroke="#FF0055" stroke-width="1.8"/>
+  <!-- Glitch Eyes -->
+  <rect x="42" y="44" width="14" height="6" fill="#00FFFF"/>
+  <rect x="64" y="48" width="16" height="6" fill="#FF0055"/>
+  <!-- Scanlines & Noise Bars -->
+  <line x1="30" y1="36" x2="90" y2="36" stroke="#00FFFF" stroke-width="1" opacity="0.6"/>
+  <line x1="26" y1="62" x2="94" y2="62" stroke="#FF0055" stroke-width="1.5" opacity="0.8"/>
+  <line x1="36" y1="78" x2="84" y2="78" stroke="#00FFFF" stroke-width="1" opacity="0.6"/>
+</svg>

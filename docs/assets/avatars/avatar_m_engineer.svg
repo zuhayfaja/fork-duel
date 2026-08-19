@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#241505"/>
+      <stop offset="100%" stop-color="#0B0601"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="url(#bg)" stroke="#FFB800" stroke-width="2.5"/>
+  <!-- Headset band -->
+  <path d="M30 52 A32 32 0 0 1 90 52" fill="none" stroke="#FFB800" stroke-width="3.5"/>
+  <rect x="24" y="44" width="8" height="20" rx="3" fill="#FF3D00"/>
+  <rect x="88" y="44" width="8" height="20" rx="3" fill="#FF3D00"/>
+  <!-- Face Structure -->
+  <polygon points="40,42 80,42 76,74 60,92 44,74" fill="#3D240A" stroke="#FFB800" stroke-width="1.5"/>
+  <!-- Overclock Cybernetic Monocle Left -->
+  <circle cx="48" cy="52" r="9" fill="#1A0F02" stroke="#FFB800" stroke-width="2"/>
+  <circle cx="48" cy="52" r="4" fill="#FF3D00"/>
+  <!-- Right Eye Natural Scanner -->
+  <line x1="66" y1="52" x2="76" y2="52" stroke="#FFB800" stroke-width="2.5"/>
+  <!-- Circuit Traces -->
+  <path d="M57 68 L60 74 L60 84" fill="none" stroke="#FFB800" stroke-width="1.5"/>
+  <circle cx="60" cy="84" r="2" fill="#FF3D00"/>
+</svg>

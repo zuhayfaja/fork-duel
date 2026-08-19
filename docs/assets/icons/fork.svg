@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="forkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F472B6"/>
+      <stop offset="100%" stop-color="#9333EA"/>
+    </linearGradient>
+  </defs>
+  <!-- Chrono-Tree Fork Timeline Branch -->
+  <circle cx="16" cy="48" r="6" fill="#F472B6"/>
+  <circle cx="32" cy="32" r="6" fill="#F472B6"/>
+  <circle cx="48" cy="16" r="6" fill="#00E5FF"/>
+  <circle cx="48" cy="48" r="6" fill="#F472B6"/>
+  <path d="M 16,48 L 32,32 L 48,16 M 32,32 L 48,48" stroke="url(#forkGrad)" stroke-width="4" stroke-linecap="round"/>
+</svg>

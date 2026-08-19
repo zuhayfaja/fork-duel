@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="200" height="120">
+  <rect width="200" height="120" fill="#0A0E1A"/>
+  <!-- Overheating Visor & Circuit Mask -->
+  <polygon points="100,20 140,55 130,100 70,100 60,55" fill="#240B1A" stroke="#F72585" stroke-width="2.5"/>
+  <!-- Thermal Crimson Eye Slit -->
+  <line x1="75" y1="52" x2="125" y2="52" stroke="#EF4444" stroke-width="5" stroke-linecap="round"/>
+  <!-- Overheat Flame Embers -->
+  <polygon points="100,70 110,85 90,85" fill="#F97316"/>
+  <circle cx="100" cy="78" r="3" fill="#FEF08A"/>
+</svg>

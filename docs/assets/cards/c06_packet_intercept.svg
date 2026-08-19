@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="200" height="120">
+  <rect width="200" height="120" fill="#0A0E1A"/>
+  <!-- Intercept Firewall Barrier -->
+  <polygon points="90,15 110,15 110,105 90,105" fill="#0284C7" stroke="#00E5FF" stroke-width="2"/>
+  <!-- Packet Nodes Deflecting -->
+  <circle cx="45" cy="40" r="10" fill="#0E223D" stroke="#38BDF8" stroke-width="2"/>
+  <circle cx="45" cy="80" r="10" fill="#0E223D" stroke="#38BDF8" stroke-width="2"/>
+  <path d="M 55,40 L 85,55 M 55,80 L 85,65" stroke="#00E5FF" stroke-width="2" stroke-dasharray="4 2"/>
+  <circle cx="150" cy="60" r="14" fill="#0F172A" stroke="#64748B" stroke-width="2" stroke-dasharray="4 4"/>
+</svg>

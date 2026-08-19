@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1F0F02"/>
+      <stop offset="100%" stop-color="#080300"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="url(#bg)" stroke="#F59E0B" stroke-width="2.5"/>
+  <!-- Solar Cyber Crown Rays -->
+  <line x1="60" y1="12" x2="60" y2="24" stroke="#F59E0B" stroke-width="3"/>
+  <line x1="34" y1="22" x2="42" y2="32" stroke="#F59E0B" stroke-width="2.5"/>
+  <line x1="86" y1="22" x2="78" y2="32" stroke="#F59E0B" stroke-width="2.5"/>
+  <!-- Floating Archon Helm -->
+  <polygon points="42,34 78,34 84,66 60,94 36,66" fill="#3D2005" stroke="#8B5CF6" stroke-width="2"/>
+  <!-- Central Cosmic Core -->
+  <circle cx="60" cy="56" r="14" fill="#170A01" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="60" cy="56" r="7" fill="#8B5CF6"/>
+  <circle cx="60" cy="56" r="3" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="tauntGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FED7AA"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+  <!-- Cyber Fortress Wall / Bastion Shield -->
+  <path d="M 12,16 L 22,16 L 22,22 L 30,22 L 30,16 L 34,16 L 34,22 L 42,22 L 42,16 L 52,16 L 52,36 C 52,48 42,56 32,60 C 22,56 12,48 12,36 Z" fill="#1C140E" stroke="url(#tauntGrad)" stroke-width="3"/>
+  <circle cx="32" cy="38" r="5" fill="url(#tauntGrad)"/>
+</svg>

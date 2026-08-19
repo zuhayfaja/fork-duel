@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 160" width="720" height="160">
+  <defs>
+    <linearGradient id="cyanText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#80F8FF"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+    <linearGradient id="magentaText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF7DF8"/>
+      <stop offset="100%" stop-color="#F72585"/>
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFD166"/>
+      <stop offset="100%" stop-color="#F77F00"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left Icon Mark -->
+  <g transform="translate(20, 20) scale(0.24)">
+    <circle cx="256" cy="256" r="180" fill="none" stroke="#00E5FF" stroke-width="6" stroke-dasharray="14 10" stroke-opacity="0.6"/>
+    <path d="M 180,100 L 180,210 C 180,240 210,270 240,285 L 240,390 L 210,430 L 256,410 L 256,290 C 220,275 204,240 204,210 L 204,100 Z" fill="#00E5FF"/>
+    <path d="M 332,100 L 332,210 C 332,240 302,270 272,285 L 272,390 L 302,430 L 256,410 L 256,290 C 292,275 308,240 308,210 L 308,100 Z" fill="#F72585"/>
+    <polygon points="256,70 270,120 256,260 242,120" fill="#FFD166"/>
+    <polygon points="256,220 286,256 256,292 226,256" fill="#0A0E1A" stroke="#FFD166" stroke-width="6"/>
+  </g>
+
+  <!-- Typography: FORK -->
+  <text x="170" y="98" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="76" letter-spacing="4" fill="url(#cyanText)">FORK</text>
+  
+  <!-- Divider Diamond -->
+  <polygon points="415,68 425,80 415,92 405,80" fill="url(#goldAccent)"/>
+
+  <!-- Typography: DUEL -->
+  <text x="445" y="98" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="76" letter-spacing="4" fill="url(#magentaText)">DUEL</text>
+
+  <!-- Subtitle -->
+  <text x="172" y="132" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="14" letter-spacing="5" fill="#8E99B4">PROVABLY FAIR · P2P CRYPTOGRAPHIC BATTLE</text>
+</svg>

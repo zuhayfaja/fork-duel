@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="200" height="120">
+  <rect width="200" height="120" fill="#0A0E1A"/>
+  <!-- Leeching Siphon Vortex -->
+  <path d="M 40,60 C 70,20 130,20 160,60 C 130,100 70,100 40,60 Z" fill="none" stroke="#F72585" stroke-width="3"/>
+  <circle cx="100" cy="60" r="18" fill="#581C87" stroke="#A855F7" stroke-width="2"/>
+  <path d="M 85,60 L 115,60 M 100,45 L 100,75" stroke="#4ADE80" stroke-width="3" stroke-linecap="round"/>
+</svg>

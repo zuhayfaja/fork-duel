@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%" fx="50%" fy="30%">
+      <stop offset="0%" stop-color="#151E38"/>
+      <stop offset="60%" stop-color="#0A0E1A"/>
+      <stop offset="100%" stop-color="#04060B"/>
+    </radialGradient>
+    <linearGradient id="cyanGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#80F8FF"/>
+      <stop offset="50%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#0088FF"/>
+    </linearGradient>
+    <linearGradient id="magentaGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF7DF8"/>
+      <stop offset="50%" stop-color="#F72585"/>
+      <stop offset="100%" stop-color="#7209B7"/>
+    </linearGradient>
+    <linearGradient id="goldGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF3B0"/>
+      <stop offset="50%" stop-color="#FFD166"/>
+      <stop offset="100%" stop-color="#F77F00"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)"/>
+  <rect width="504" height="504" x="4" y="4" rx="108" fill="none" stroke="url(#cyanGlow)" stroke-width="3" stroke-opacity="0.4"/>
+
+  <!-- Cyber Grid Circuit Overlay -->
+  <path d="M 64,160 L 160,160 L 200,200 L 312,200 L 352,160 L 448,160" fill="none" stroke="#00E5FF" stroke-width="2" stroke-opacity="0.25"/>
+  <path d="M 64,352 L 160,352 L 200,312 L 312,312 L 352,352 L 448,352" fill="none" stroke="#F72585" stroke-width="2" stroke-opacity="0.25"/>
+  <circle cx="64" cy="160" r="5" fill="#00E5FF" fill-opacity="0.5"/>
+  <circle cx="448" cy="160" r="5" fill="#00E5FF" fill-opacity="0.5"/>
+  <circle cx="64" cy="352" r="5" fill="#F72585" fill-opacity="0.5"/>
+  <circle cx="448" cy="352" r="5" fill="#F72585" fill-opacity="0.5"/>
+
+  <!-- Central Outer Holographic Ring -->
+  <circle cx="256" cy="256" r="176" fill="none" stroke="url(#cyanGlow)" stroke-width="4" stroke-dasharray="14 10" stroke-opacity="0.6"/>
+  <circle cx="256" cy="256" r="148" fill="none" stroke="url(#magentaGlow)" stroke-width="2" stroke-dasharray="6 8" stroke-opacity="0.5"/>
+
+  <!-- Left Cyan Fork Prong -->
+  <g>
+    <path d="M 180,100 L 180,210 C 180,240 210,270 240,285 L 240,390 L 210,430 L 256,410 L 256,290 C 220,275 204,240 204,210 L 204,100 Z" fill="url(#cyanGlow)"/>
+    <path d="M 130,120 L 148,120 L 148,200 C 148,225 168,245 190,255 L 180,272 C 150,258 130,230 130,195 Z" fill="url(#cyanGlow)"/>
+  </g>
+
+  <!-- Right Magenta Fork Prong -->
+  <g>
+    <path d="M 332,100 L 332,210 C 332,240 302,270 272,285 L 272,390 L 302,430 L 256,410 L 256,290 C 292,275 308,240 308,210 L 308,100 Z" fill="url(#magentaGlow)"/>
+    <path d="M 382,120 L 364,120 L 364,200 C 364,225 344,245 322,255 L 332,272 C 362,258 382,230 382,195 Z" fill="url(#magentaGlow)"/>
+  </g>
+
+  <!-- Center Spear / Cryptographic Merkle Diamond -->
+  <g>
+    <polygon points="256,70 270,120 256,260 242,120" fill="url(#goldGlow)"/>
+    <polygon points="256,220 286,256 256,292 226,256" fill="#0A0E1A" stroke="url(#goldGlow)" stroke-width="5"/>
+    <circle cx="256" cy="256" r="10" fill="url(#goldGlow)"/>
+  </g>
+</svg>

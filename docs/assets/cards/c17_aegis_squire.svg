@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="200" height="120">
+  <rect width="200" height="120" fill="#0A0E1A"/>
+  <!-- Golden Tower Shield of the Squire -->
+  <path d="M 75,20 L 125,20 L 125,75 C 125,95 100,105 100,105 C 100,105 75,95 75,75 Z" fill="#241B08" stroke="#FFD166" stroke-width="3"/>
+  <circle cx="100" cy="55" r="12" fill="none" stroke="#F59E0B" stroke-width="2"/>
+  <polygon points="100,45 106,55 100,65 94,55" fill="#FFD166"/>
+</svg>

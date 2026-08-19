@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="200" height="120">
+  <rect width="200" height="120" fill="#0A0E1A"/>
+  <!-- Overclock Reactor Core -->
+  <circle cx="100" cy="60" r="35" fill="#3B0764" stroke="#F72585" stroke-width="3"/>
+  <polygon points="100,30 125,75 75,75" fill="none" stroke="#FEF08A" stroke-width="2.5"/>
+  <circle cx="100" cy="60" r="10" fill="#EF4444"/>
+  <circle cx="100" cy="60" r="4" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="200" height="120">
+  <rect width="200" height="120" fill="#0A0E1A"/>
+  <!-- Hexagonal Honeycomb Forcefield -->
+  <g stroke="#FFD166" stroke-width="2" fill="#241B08" fill-opacity="0.5">
+    <polygon points="100,20 120,32 120,54 100,66 80,54 80,32"/>
+    <polygon points="60,44 80,56 80,78 60,90 40,78 40,56"/>
+    <polygon points="140,44 160,56 160,78 140,90 120,78 120,56"/>
+    <polygon points="100,68 120,80 120,102 100,114 80,102 80,80"/>
+  </g>
+</svg>
