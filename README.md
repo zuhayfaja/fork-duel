@@ -21,7 +21,7 @@ verify that neither player could rig the deck, the rolls, or the result.
 
 | Build | File | Notes |
 |---|---|---|
-| Android | `fork-duel-0.0.1-android.apk` | One APK, arm64 + x86_64. [Latest release](https://github.com/zuhayfaja/fork-duel/releases/latest) |
+| Android | `fork-duel-0.0.2-android.apk` | One APK, arm64 + x86_64. [Latest release](https://github.com/zuhayfaja/fork-duel/releases/latest) |
 | Checksums | `SHA256SUMS` | Verify with `sha256sum -c SHA256SUMS` |
 | iOS | — | Not yet — the Swift plugin needs a macOS build host |
 

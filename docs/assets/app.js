@@ -44,8 +44,8 @@
 
   /* ── Latest-release wiring (static fallbacks keep links alive offline) ── */
   var FALLBACK = {
-    version: 'v0.0.1',
-    apk: 'https://github.com/zuhayfaja/fork-duel/releases/latest/download/fork-duel-0.0.1-android.apk',
+    version: 'v0.0.2',
+    apk: 'https://github.com/zuhayfaja/fork-duel/releases/latest/download/fork-duel-0.0.2-android.apk',
     sha: 'https://github.com/zuhayfaja/fork-duel/releases/latest/download/SHA256SUMS',
     size: '217 MB'
   };
