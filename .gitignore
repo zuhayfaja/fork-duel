@@ -1,0 +1,13 @@
+# Distribution-only repository.
+# EVERYTHING is ignored except the whitelisted distribution files below.
+# This makes it structurally impossible to accidentally publish source code
+# (runtime/, app/, packages/, billing/) with a `git add .`.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/docs/
+
+# Internal engineering docs stay private — distribution repo only.
+/docs/ARCHITECTURE.md
+/docs/GAME-DESIGN.md
